@@ -192,6 +192,3 @@ caches `agg_<arch>_<modality>.parquet`.
 
 [paper citation to be added upon acceptance]
 
-## License
-
-<!-- TODO: choose a license (e.g. MIT) and add a LICENSE file. -->
