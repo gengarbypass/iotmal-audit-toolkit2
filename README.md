@@ -190,22 +190,7 @@ caches `agg_<arch>_<modality>.parquet`.
 
 ## Citation
 
-If you use this code, please cite:
-
-```bibtex
-@article{TODO2026,
-  title   = {<PAPER TITLE>},
-  author  = {<AUTHORS>},
-  journal = {<VENUE>},
-  year    = {2026}
-}
-```
-
-Please also cite the dataset (Dadkhah et al., *CIC-YNU-IoTMal: A
-Comprehensive Multilayer Dataset for Static and Dynamic Analysis of IoT
-Malware Behavior*, 2026 — see the
-[dataset page](https://www.unb.ca/cic/datasets/ynu-iot-2026.html) for the
-authoritative reference).
+[paper citation to be added upon acceptance]
 
 ## License
 
